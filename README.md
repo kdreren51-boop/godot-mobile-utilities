@@ -16,6 +16,21 @@ A drop-in `MarginContainer` extension that automatically applies OS safe-area in
 - Optional extra padding in pixels
 - Automatically updates on viewport size changes
 
+### 3. `ReconnectTimer` (`src/network/reconnect_timer.gd`)
+An exponential backoff reconnection timer with jitter for WebSocket/TCP multiplayer clients recovering from mobile network drops.
+- Configurable base delay, max delay, max attempts, and jitter ratio
+- Signals: `reconnect_attempt`, `reconnect_exhausted`
+
+### 4. `HapticFeedback` (`src/audio/haptic_feedback.gd`)
+A mobile haptic/vibration feedback helper with semantic presets.
+- Presets: `tap_light()`, `tap_medium()`, `tap_heavy()`, `play_error()`
+- Built-in enable/disable toggle for settings screens
+
+### 5. `SaveManager` (`src/storage/save_manager.gd`)
+A lightweight JSON save/load manager for safely storing user preferences (audio, haptics, language) in `user://`.
+- Automatic fallback to default values if the file is missing or corrupted
+- Signals: `data_saved`, `data_loaded`, `save_error`
+
 ## Installation
 1. Copy the desired scripts from `src/` into your Godot 4 project (e.g. `res://addons/mobile_utilities/`).
 2. Add them to your scene tree or reference them via their `class_name`.

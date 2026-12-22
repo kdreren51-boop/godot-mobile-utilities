@@ -31,6 +31,16 @@ A lightweight JSON save/load manager for safely storing user preferences (audio,
 - Automatic fallback to default values if the file is missing or corrupted
 - Signals: `data_saved`, `data_loaded`, `save_error`
 
+### 6. `SwipeDetector` (`src/input/swipe_detector.gd`)
+A touch and mouse swipe gesture detector for mobile UI navigation and gameplay.
+- Directional signals: `swiped_left`, `swiped_right`, `swiped_up`, `swiped_down`, and `swiped`
+- Configurable minimum distance, maximum duration, and desktop mouse testing toggle
+
+### 7. `DebugOverlay` (`src/debug/debug_overlay.gd`)
+A lightweight on-screen performance overlay for mobile debugging.
+- Displays live FPS, static memory usage (MB), and active node count
+- Adjustable update interval, font size, and visibility toggle
+
 ## Installation
 1. Copy the desired scripts from `src/` into your Godot 4 project (e.g. `res://addons/mobile_utilities/`).
 2. Add them to your scene tree or reference them via their `class_name`.
